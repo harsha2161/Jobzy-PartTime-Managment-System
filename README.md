@@ -1,11 +1,8 @@
-# Microservices Project
+# Jobzy-PartTime-Managment-System
 
 A microservices-based application with separate business and infrastructure repositories.
-
 ## Repositories
-
 ### 1. Business Services
-[View Business Services](https://github.com/YOUR_USERNAME/business-services)
-
+[View Business Services](https://github.com/harsha2161/Jobzy-business-services)
 ### 2. Infrastructure
-[View Infrastructure](https://github.com/YOUR_USERNAME/infrastructure)
+[View Infrastructure](https://github.com/harsha2161/Jobzy-infrastructure-services)
